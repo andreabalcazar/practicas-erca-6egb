@@ -74,10 +74,10 @@ const PRACTICA = {
   ],
 
   institucion: {
-    nombre: "Escuelas Municipales de Loja",
-    asignatura: "Informática Educativa",
-    grado: "Sexto grado de EGB (Subnivel Medio) · Paralelo «A»",
-    unidad: "Unidad didáctica 2 (Bloque 3: Ofimática) · Utilizando Office: Word",
+    nombre: "Escuela de educacion basica Parcialidad de los Paltas",
+    asignatura: "Matematicas",
+    grado: "Quinto grado de EGB (Subnivel Medio) · Paralelo «A»",
+    unidad: "Unidad didáctica 2 (Bloque 2: Los numeros en el cosmo) · Los nuemros naturales y sus operaciones",
     anio: "Año lectivo 2026 – 2027"
   },
 
